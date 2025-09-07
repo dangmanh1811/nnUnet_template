@@ -1,0 +1,938 @@
+{
+    "foreground_mean": {
+        "Dice": 0.950711026700575,
+        "FN": 16654.280701754386,
+        "FP": 15892.561403508771,
+        "IoU": 0.9072593250628547,
+        "TN": 6719761.614035088,
+        "TP": 307102.63157894736,
+        "n_pred": 322995.1929824561,
+        "n_ref": 323756.91228070174
+    },
+    "mean": {
+        "1": {
+            "Dice": 0.950711026700575,
+            "FN": 16654.280701754386,
+            "FP": 15892.561403508771,
+            "IoU": 0.9072593250628547,
+            "TN": 6719761.614035088,
+            "TP": 307102.63157894736,
+            "n_pred": 322995.1929824561,
+            "n_ref": 323756.91228070174
+        }
+    },
+    "metric_per_case": [
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9739364717982076,
+                    "FN": 4303,
+                    "FP": 7557,
+                    "IoU": 0.9491970477744794,
+                    "TN": 2678549,
+                    "TP": 221591,
+                    "n_pred": 229148,
+                    "n_ref": 225894
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_10.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_10.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9619449744377663,
+                    "FN": 7115,
+                    "FP": 12551,
+                    "IoU": 0.9266801380945635,
+                    "TN": 6613058,
+                    "TP": 248556,
+                    "n_pred": 261107,
+                    "n_ref": 255671
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_103.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_103.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9677368981128749,
+                    "FN": 7984,
+                    "FP": 17635,
+                    "IoU": 0.9374905451369064,
+                    "TN": 7257870,
+                    "TP": 384223,
+                    "n_pred": 401858,
+                    "n_ref": 392207
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_108.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_108.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9575071074660785,
+                    "FN": 13521,
+                    "FP": 15012,
+                    "IoU": 0.9184783074527507,
+                    "TN": 9326795,
+                    "TP": 321472,
+                    "n_pred": 336484,
+                    "n_ref": 334993
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_109.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_109.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9582824447346793,
+                    "FN": 13939,
+                    "FP": 20526,
+                    "IoU": 0.9199062067170491,
+                    "TN": 10809116,
+                    "TP": 395843,
+                    "n_pred": 416369,
+                    "n_ref": 409782
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_125.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_125.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9639428245566473,
+                    "FN": 6293,
+                    "FP": 12992,
+                    "IoU": 0.9303953945824986,
+                    "TN": 7390647,
+                    "TP": 257780,
+                    "n_pred": 270772,
+                    "n_ref": 264073
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_126.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_126.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9675092579991261,
+                    "FN": 4005,
+                    "FP": 5067,
+                    "IoU": 0.9370633736862187,
+                    "TN": 2767855,
+                    "TP": 135073,
+                    "n_pred": 140140,
+                    "n_ref": 139078
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_141.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_141.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9603624514989376,
+                    "FN": 15211,
+                    "FP": 27378,
+                    "IoU": 0.923747370305716,
+                    "TN": 7109187,
+                    "TP": 515936,
+                    "n_pred": 543314,
+                    "n_ref": 531147
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_146.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_146.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9645139980002857,
+                    "FN": 2155,
+                    "FP": 5795,
+                    "IoU": 0.9314601994982369,
+                    "TN": 3045609,
+                    "TP": 108041,
+                    "n_pred": 113836,
+                    "n_ref": 110196
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_152.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_152.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9645632564802129,
+                    "FN": 16920,
+                    "FP": 10317,
+                    "IoU": 0.9315520841971939,
+                    "TN": 6483357,
+                    "TP": 370686,
+                    "n_pred": 381003,
+                    "n_ref": 387606
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_157.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_157.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7861375773176073,
+                    "FN": 4095,
+                    "FP": 174037,
+                    "IoU": 0.6476331770616977,
+                    "TN": 8415558,
+                    "TP": 327398,
+                    "n_pred": 501435,
+                    "n_ref": 331493
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_158.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_158.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9653613863476961,
+                    "FN": 24246,
+                    "FP": 25783,
+                    "IoU": 0.9330421014734245,
+                    "TN": 14817629,
+                    "TP": 697142,
+                    "n_pred": 722925,
+                    "n_ref": 721388
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_174.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_174.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9420728303045529,
+                    "FN": 20270,
+                    "FP": 12932,
+                    "IoU": 0.8904893052096905,
+                    "TN": 9373615,
+                    "TP": 269983,
+                    "n_pred": 282915,
+                    "n_ref": 290253
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_177.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_177.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9186892215313361,
+                    "FN": 105964,
+                    "FP": 19808,
+                    "IoU": 0.8496070138433006,
+                    "TN": 12533055,
+                    "TP": 710517,
+                    "n_pred": 730325,
+                    "n_ref": 816481
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_179.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_179.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9502366318551145,
+                    "FN": 6731,
+                    "FP": 2070,
+                    "IoU": 0.9051912656605156,
+                    "TN": 3068259,
+                    "TP": 84028,
+                    "n_pred": 86098,
+                    "n_ref": 90759
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_18.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_18.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9555187672445208,
+                    "FN": 10894,
+                    "FP": 10467,
+                    "IoU": 0.9148261713843688,
+                    "TN": 7416919,
+                    "TP": 229432,
+                    "n_pred": 239899,
+                    "n_ref": 240326
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_182.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_182.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9613318082192421,
+                    "FN": 17771,
+                    "FP": 31822,
+                    "IoU": 0.9255427438969462,
+                    "TN": 8918580,
+                    "TP": 616467,
+                    "n_pred": 648289,
+                    "n_ref": 634238
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_189.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_189.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9672754791395506,
+                    "FN": 14868,
+                    "FP": 5975,
+                    "IoU": 0.936624878756275,
+                    "TN": 9347917,
+                    "TP": 308040,
+                    "n_pred": 314015,
+                    "n_ref": 322908
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_204.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_204.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.958834396103797,
+                    "FN": 10946,
+                    "FP": 5232,
+                    "IoU": 0.9209240033628561,
+                    "TN": 2707412,
+                    "TP": 188410,
+                    "n_pred": 193642,
+                    "n_ref": 199356
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_250.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_250.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9529602369644917,
+                    "FN": 14767,
+                    "FP": 7212,
+                    "IoU": 0.9101471315680816,
+                    "TN": 9192573,
+                    "TP": 222632,
+                    "n_pred": 229844,
+                    "n_ref": 237399
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_264.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_264.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9770887343860476,
+                    "FN": 9304,
+                    "FP": 6250,
+                    "IoU": 0.9552038062652463,
+                    "TN": 7320495,
+                    "TP": 331663,
+                    "n_pred": 337913,
+                    "n_ref": 340967
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_268.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_268.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9476493482424168,
+                    "FN": 1974,
+                    "FP": 14974,
+                    "IoU": 0.9005072089419058,
+                    "TN": 2741656,
+                    "TP": 153396,
+                    "n_pred": 168370,
+                    "n_ref": 155370
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_274.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_274.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9010458891397712,
+                    "FN": 68353,
+                    "FP": 20261,
+                    "IoU": 0.8199122058285575,
+                    "TN": 6389220,
+                    "TP": 403446,
+                    "n_pred": 423707,
+                    "n_ref": 471799
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_28.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_28.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9612312958900202,
+                    "FN": 9988,
+                    "FP": 18551,
+                    "IoU": 0.9253564263987006,
+                    "TN": 8137343,
+                    "TP": 353798,
+                    "n_pred": 372349,
+                    "n_ref": 363786
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_282.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_282.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9489039745672122,
+                    "FN": 8332,
+                    "FP": 10071,
+                    "IoU": 0.9027757232518332,
+                    "TN": 5782684,
+                    "TP": 170881,
+                    "n_pred": 180952,
+                    "n_ref": 179213
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_295.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_295.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9490331751162797,
+                    "FN": 13929,
+                    "FP": 4250,
+                    "IoU": 0.9030096408811776,
+                    "TN": 2724569,
+                    "TP": 169252,
+                    "n_pred": 173502,
+                    "n_ref": 183181
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_309.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_309.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9653955422006486,
+                    "FN": 22140,
+                    "FP": 10589,
+                    "IoU": 0.933105917844281,
+                    "TN": 7178446,
+                    "TP": 456537,
+                    "n_pred": 467126,
+                    "n_ref": 478677
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_311.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_311.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9232138333755516,
+                    "FN": 14438,
+                    "FP": 8600,
+                    "IoU": 0.8573789875752942,
+                    "TN": 7506179,
+                    "TP": 138495,
+                    "n_pred": 147095,
+                    "n_ref": 152933
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_317.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_317.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9619761820917502,
+                    "FN": 8878,
+                    "FP": 19628,
+                    "IoU": 0.9267380627452795,
+                    "TN": 7278615,
+                    "TP": 360591,
+                    "n_pred": 380219,
+                    "n_ref": 369469
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_318.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_318.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.891500041558404,
+                    "FN": 37951,
+                    "FP": 22097,
+                    "IoU": 0.8042400315573623,
+                    "TN": 7360969,
+                    "TP": 246695,
+                    "n_pred": 268792,
+                    "n_ref": 284646
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_326.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_326.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9630151220979518,
+                    "FN": 2945,
+                    "FP": 7875,
+                    "IoU": 0.9286684334744143,
+                    "TN": 3176314,
+                    "TP": 140866,
+                    "n_pred": 148741,
+                    "n_ref": 143811
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_347.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_347.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9676488332247399,
+                    "FN": 2740,
+                    "FP": 3963,
+                    "IoU": 0.9373252671834239,
+                    "TN": 2805051,
+                    "TP": 100246,
+                    "n_pred": 104209,
+                    "n_ref": 102986
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_348.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_348.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9639599381691234,
+                    "FN": 18327,
+                    "FP": 18208,
+                    "IoU": 0.9304272814176953,
+                    "TN": 7994546,
+                    "TP": 488599,
+                    "n_pred": 506807,
+                    "n_ref": 506926
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_354.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_354.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.954284349388957,
+                    "FN": 5658,
+                    "FP": 6017,
+                    "IoU": 0.912565809674303,
+                    "TN": 2778471,
+                    "TP": 121854,
+                    "n_pred": 127871,
+                    "n_ref": 127512
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_355.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_355.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9423915239324359,
+                    "FN": 15852,
+                    "FP": 18653,
+                    "IoU": 0.8910589743346878,
+                    "TN": 7350981,
+                    "TP": 282226,
+                    "n_pred": 300879,
+                    "n_ref": 298078
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_369.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_369.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9475742847249831,
+                    "FN": 20069,
+                    "FP": 20811,
+                    "IoU": 0.9003716566136599,
+                    "TN": 5748267,
+                    "TP": 369445,
+                    "n_pred": 390256,
+                    "n_ref": 389514
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_371.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_371.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9491008072475663,
+                    "FN": 25488,
+                    "FP": 23504,
+                    "IoU": 0.9031321118077511,
+                    "TN": 6375519,
+                    "TP": 456769,
+                    "n_pred": 480273,
+                    "n_ref": 482257
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_376.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_376.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9362545980121517,
+                    "FN": 16856,
+                    "FP": 20368,
+                    "IoU": 0.880149137436974,
+                    "TN": 7357126,
+                    "TP": 273362,
+                    "n_pred": 293730,
+                    "n_ref": 290218
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_378.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_378.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9636489344872238,
+                    "FN": 10088,
+                    "FP": 14728,
+                    "IoU": 0.9298479700123817,
+                    "TN": 6527534,
+                    "TP": 328930,
+                    "n_pred": 343658,
+                    "n_ref": 339018
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_38.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_38.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9531796038958259,
+                    "FN": 10047,
+                    "FP": 4168,
+                    "IoU": 0.9105474133319909,
+                    "TN": 2753089,
+                    "TP": 144696,
+                    "n_pred": 148864,
+                    "n_ref": 154743
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_380.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_380.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9669428204651452,
+                    "FN": 14556,
+                    "FP": 15135,
+                    "IoU": 0.9360012588078831,
+                    "TN": 7203781,
+                    "TP": 434240,
+                    "n_pred": 449375,
+                    "n_ref": 448796
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_386.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_386.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.930242679833711,
+                    "FN": 24326,
+                    "FP": 22154,
+                    "IoU": 0.8695829066064339,
+                    "TN": 9228245,
+                    "TP": 309915,
+                    "n_pred": 332069,
+                    "n_ref": 334241
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_393.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_393.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9360127340833351,
+                    "FN": 32247,
+                    "FP": 18846,
+                    "IoU": 0.8797217448621671,
+                    "TN": 7242922,
+                    "TP": 373697,
+                    "n_pred": 392543,
+                    "n_ref": 405944
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_419.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_419.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9733759024679525,
+                    "FN": 10282,
+                    "FP": 16745,
+                    "IoU": 0.9481327243417518,
+                    "TN": 7998600,
+                    "TP": 494053,
+                    "n_pred": 510798,
+                    "n_ref": 504335
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_42.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_42.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9472340839598951,
+                    "FN": 20067,
+                    "FP": 8131,
+                    "IoU": 0.8997575524888197,
+                    "TN": 6108462,
+                    "TP": 253100,
+                    "n_pred": 261231,
+                    "n_ref": 273167
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_422.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_422.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9460730914167211,
+                    "FN": 16008,
+                    "FP": 4041,
+                    "IoU": 0.8976648036138121,
+                    "TN": 2965173,
+                    "TP": 175866,
+                    "n_pred": 179907,
+                    "n_ref": 191874
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_425.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_425.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9558916664459284,
+                    "FN": 43328,
+                    "FP": 11623,
+                    "IoU": 0.9155100440508315,
+                    "TN": 9026415,
+                    "TP": 595434,
+                    "n_pred": 607057,
+                    "n_ref": 638762
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_431.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_431.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9335309550820282,
+                    "FN": 17486,
+                    "FP": 20364,
+                    "IoU": 0.8753474463516486,
+                    "TN": 9373156,
+                    "TP": 265794,
+                    "n_pred": 286158,
+                    "n_ref": 283280
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_439.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_439.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9642164043621431,
+                    "FN": 5025,
+                    "FP": 12123,
+                    "IoU": 0.9309052667206595,
+                    "TN": 7419531,
+                    "TP": 231033,
+                    "n_pred": 243156,
+                    "n_ref": 236058
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_44.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_44.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9510496150846136,
+                    "FN": 5938,
+                    "FP": 1279,
+                    "IoU": 0.9066678736776763,
+                    "TN": 3250674,
+                    "TP": 70109,
+                    "n_pred": 71388,
+                    "n_ref": 76047
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_445.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_445.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9459810360343803,
+                    "FN": 36447,
+                    "FP": 9112,
+                    "IoU": 0.8974990663120902,
+                    "TN": 7223238,
+                    "TP": 398915,
+                    "n_pred": 408027,
+                    "n_ref": 435362
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_459.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_459.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9807706507178043,
+                    "FN": 2875,
+                    "FP": 2594,
+                    "IoU": 0.9622668846894211,
+                    "TN": 2767061,
+                    "TP": 139470,
+                    "n_pred": 142064,
+                    "n_ref": 142345
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_48.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_48.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9611301437290806,
+                    "FN": 23534,
+                    "FP": 15950,
+                    "IoU": 0.9251689592564656,
+                    "TN": 6746854,
+                    "TP": 488158,
+                    "n_pred": 504108,
+                    "n_ref": 511692
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_481.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_481.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9393620128129772,
+                    "FN": 25230,
+                    "FP": 7576,
+                    "IoU": 0.8856575232651354,
+                    "TN": 7593794,
+                    "TP": 254104,
+                    "n_pred": 261680,
+                    "n_ref": 279334
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_488.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_488.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9612298140748324,
+                    "FN": 6417,
+                    "FP": 7671,
+                    "IoU": 0.9253536798601176,
+                    "TN": 6692550,
+                    "TP": 174642,
+                    "n_pred": 182313,
+                    "n_ref": 181059
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_50.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_50.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9734194402917082,
+                    "FN": 10461,
+                    "FP": 16671,
+                    "IoU": 0.9482153456795543,
+                    "TN": 7143773,
+                    "TP": 496807,
+                    "n_pred": 513478,
+                    "n_ref": 507268
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_501.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_501.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9572514392087239,
+                    "FN": 9712,
+                    "FP": 12127,
+                    "IoU": 0.9180079217585553,
+                    "TN": 10481549,
+                    "TP": 244516,
+                    "n_pred": 256643,
+                    "n_ref": 254228
+                }
+            },
+            "prediction_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_results/Dataset001_CirrMRI600/nnUNetTrainer_100epochs__default_24gb__3d_fullres/fold_3/validation/case_51.nii.gz",
+            "reference_file": "/home/hien/hien/cirrai/nnUnet_exp/nnUNet_preprocessed/Dataset001_CirrMRI600/gt_segmentations/case_51.nii.gz"
+        }
+    ]
+}
